@@ -11,13 +11,14 @@ public class Ejercicio1 {
         int mayor;
         int numeros;
         int media;
+        int suma;
 
 
 
-
+        System.out.println("cuantos numeros quieres generar");
+        numeros = sc.nextInt();
 
         for (int i = 5; i < 15; i++) {
-            System.out.println("cuantos numeros quieres generar");
             arrayn[i] = random.nextInt(100) + 1;
             while(arrayn[i] > 15 || arrayn[i] < 5){
                 System.out.println("Vuelve a introducir otro numero");
@@ -46,8 +47,10 @@ public class Ejercicio1 {
             }
 
         }
+
         for (int i = 5; i < 15; i++) {
-            media = ( numeros / arrayn[i];
+            suma = numeros + arrayn[i];
+            media = suma / arrayn[i];
             System.out.println(" media " + media);
             media = sc.nextInt();
 
